@@ -1,4 +1,4 @@
-# Welcome to the quarkus-reactive-crud-archetype
+# Welcome to the Quarkus Reactive CRUD Archetype
 
 ## Author
 
@@ -44,6 +44,19 @@ If you want to learn more about Quarkus, please visit its website: https://quark
 You need to run the following command to give permission to execute script mvnw
 ```
 chmod 0755 mvnw
+```
+
+### Execute the Docker Compose to Up the Database example
+
+Access the directory of Docker Compose
+
+```shell script
+  cd $path_project/src/main/docker-compose
+```
+
+Run the Docker Compose command to Up the container
+```shell script
+  docker-compose -f postgres.yml up
 ```
 
 ## Running the application in dev mode
@@ -94,9 +107,46 @@ If you want to learn more about building native executables, please consult http
 This Application is divided into some packages, to provide a pretty understood about 
 how to build applications with Clean Architecture concepts.
 
-Each Package has its responsibilities, which will explain below the image:
+```shell script
+├── app
+│   ├── dto
+│   │   ├── PaymentRequest.java
+│   │   └── PaymentResponse.java
+│   ├── rest
+│   │   ├── PaymentResource.java
+│   │   └── ResourceInterceptor.java
+│   └── service
+│       ├── PaymentServiceFacade.java
+│       └── PaymentService.java
+├── cross
+│   └── ZonedDateFactory.java
+├── domain
+│   ├── entity
+│   │   └── EPayment.java
+│   ├── gateway
+│   │   └── IPaymentGateway.java
+│   └── usecase
+│       ├── IDeletePaymentUseCase.java
+│       ├── IFindPaymentUseCase.java
+│       ├── impl
+│       │   ├── DeletePaymentUseCase.java
+│       │   ├── FindPaymentUseCase.java
+│       │   ├── SavePaymentUseCase.java
+│       │   └── UpdatePaymentUseCase.java
+│       ├── ISavePaymentUseCase.java
+│       └── IUpdatePaymentUseCase.java
+└── infra
+    ├── dataprovider
+    │   └── PaymentDataProvider.java
+    └── db
+        ├── model
+        │   └── Payment.java
+        └── repository
+            ├── IPaymentRepository.java
+            └── PaymentRepository.java
 
-![alt text for screen readers](tree.png "Project Structure")
+```
+Each Package has its responsibilities, that we explain below:
 
 ### App
     TODO:
@@ -109,18 +159,3 @@ Each Package has its responsibilities, which will explain below the image:
 
 ### Infra -> DB
     TODO:
-    
-## Postgres Container
-
-### Execute the Docker Compose to Up the Database example
-
-Access the directory of Docker Compose
-
-```shell script
-  cd $path_project/src/main/docker-compose
-```
-
-Run the Docker Compose command to Up the container
-```shell script
-  docker-compose -f postgres.yml up
-```
