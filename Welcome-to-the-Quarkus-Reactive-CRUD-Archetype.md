@@ -2,9 +2,9 @@
 
 ## Author
 
-   Name: Luiz Henrique de Sousa Ribas
-  Email: lhs.ribas@gmail.com
-Linkdin: https://www.linkedin.com/in/lhsribas/
+<p>**Name:** Luiz Henrique de Sousa Ribas</p>
+<p>**Email:** lhs.ribas@gmail.com</p>
+<p>**Linkdin:** https://www.linkedin.com/in/lhsribas/</p>
 
 ## How to use the Archetype
 
