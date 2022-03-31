@@ -1,5 +1,11 @@
 # Welcome to the quarkus-reactive-crud-archetype
 
+## Author
+
+   Name: Luiz Henrique de Sousa Ribas
+  Email: lhs.ribas@gmail.com
+Linkdin: https://www.linkedin.com/in/lhsribas/
+
 ## How to use the Archetype
 
 1. Firstly you need to check out this repo on your machine, using the command git clone
